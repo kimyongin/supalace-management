@@ -18,6 +18,9 @@ ALIASES = {
     "박문자": "201",
     "임기성": "501",
     "박현수": "302",
+    "박옥자": "101",
+    "김용인": "402",
+    "박성재": "301",
 }
 NUMERIC_ID_RE = re.compile(r"(?<!\d)\d{10,}(?!\d)")
 
@@ -65,7 +68,7 @@ def normalize(rows: list[dict[str, str]]) -> list[dict]:
         joined = f"{memo} {counterparty}"
         match = UNIT_RE.search(joined)
         unit = match.group(1) if match else None
-        if unit is None:
+        if direction == "in" and unit is None:
             normalized_joined = re.sub(r"\s+", "", joined)
             for name, mapped_unit in ALIASES.items():
                 if name in normalized_joined:
