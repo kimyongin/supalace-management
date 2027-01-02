@@ -12,7 +12,8 @@
       "memo": "모바일",
       "counterparty": "정동헌401호",
       "unit": "401",
-      "feeMonth": "2027-01"
+      "feeMonth": "2027-01",
+      "note": "401호"
     },
     {
       "id": "54cb4e675c87a095adbb",
@@ -23,7 +24,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2027-01"
+      "feeMonth": "2027-01",
+      "note": "501호"
     },
     {
       "id": "7d8f8797be5cd37a3d99",
@@ -57,7 +59,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-12",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "9873515cfe2a1514ff37",
@@ -69,7 +71,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-12",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "d44750854512899f46c2",
@@ -80,7 +82,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-12"
+      "feeMonth": "2026-12",
+      "note": "302호"
     },
     {
       "id": "ad1a3262ee4e476e3db3",
@@ -92,7 +95,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-12",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "8df6ac2f6e5fde8165ce",
@@ -103,7 +106,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-12"
+      "feeMonth": "2026-12",
+      "note": "102호"
     },
     {
       "id": "42d48d80df50ab25b112",
@@ -115,7 +119,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-12",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "c87ac99ef7c79e9fdaf8",
@@ -127,8 +131,9 @@
       "counterparty": "09.19~12.18",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "b19747647a35d9b1e604",
@@ -161,7 +166,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-12"
+      "feeMonth": "2026-12",
+      "note": "501호"
     },
     {
       "id": "4c4bf04652c6961a2637",
@@ -172,7 +178,8 @@
       "memo": "모바일",
       "counterparty": "정동헌401호",
       "unit": "401",
-      "feeMonth": "2026-12"
+      "feeMonth": "2026-12",
+      "note": "401호"
     },
     {
       "id": "cda2b7d975464d903e06",
@@ -206,7 +213,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-11",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "923191e52e5ac1295c35",
@@ -218,7 +225,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-11",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "0b4fd0b0d52f81f9f443",
@@ -230,7 +237,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-11",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "0f4ea31fc2763058e692",
@@ -241,7 +248,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-11"
+      "feeMonth": "2026-11",
+      "note": "302호"
     },
     {
       "id": "1b85c87370c90a547085",
@@ -252,7 +260,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-11"
+      "feeMonth": "2026-11",
+      "note": "102호"
     },
     {
       "id": "3f21abe05fb4ed7b2477",
@@ -264,7 +273,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-11",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "7245b59760379bca23e2",
@@ -297,7 +306,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-11"
+      "feeMonth": "2026-11",
+      "note": "102호"
     },
     {
       "id": "0ed33b37fe42e0acbeb3",
@@ -308,7 +318,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-11"
+      "feeMonth": "2026-11",
+      "note": "501호"
     },
     {
       "id": "1600e4f1b37c3a1fc997",
@@ -319,7 +330,8 @@
       "memo": "모바일",
       "counterparty": "정동헌401호",
       "unit": "401",
-      "feeMonth": "2026-11"
+      "feeMonth": "2026-11",
+      "note": "401호"
     },
     {
       "id": "18e61b9b350401c196ff",
@@ -353,7 +365,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-10",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "87d7dd462d5f4ba3ca9d",
@@ -365,7 +377,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-10",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "2ec73282e1e74dc6d3f3",
@@ -376,7 +388,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-10"
+      "feeMonth": "2026-10",
+      "note": "302호"
     },
     {
       "id": "b45f9f57a3786d4f72f3",
@@ -387,7 +400,9 @@
       "memo": "모바일",
       "counterparty": "차동현",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "kind": "balcony_waterproofing",
+      "note": "5층 발코니 방수 비용"
     },
     {
       "id": "02448bfb868e8ddab526",
@@ -399,7 +414,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-10",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "c53d08fde9b8ab18e9c0",
@@ -411,7 +426,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-10",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "bc75e3cef5d8c27819fd",
@@ -422,7 +437,9 @@
       "memo": "모바일",
       "counterparty": "차동현",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "kind": "balcony_waterproofing",
+      "note": "5층 발코니 방수 비용"
     },
     {
       "id": "9c0514fe8e6ab28d52e5",
@@ -467,8 +484,9 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": null,
-      "status": "review",
-      "note": "402호 입금자 확인; 관리비 대상 월 확인 필요"
+      "status": "confirmed",
+      "note": "2025-01-27 402호 관리비 오환불 50,000원 회수 입금 · 관리비 납입에서 제외",
+      "kind": "refund_recovery"
     },
     {
       "id": "421192d032e9a655eef1",
@@ -479,9 +497,9 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": null,
-      "status": "review",
-      "note": "기존 현황에서 9월/10월 대상 월 확인이 남아 있음"
+      "feeMonth": "2026-09",
+      "status": "confirmed",
+      "note": "102호 · 9월분 관리비 · 10월 1일 지연 입금"
     },
     {
       "id": "b5b1f53789c64d6f26c3",
@@ -492,7 +510,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-10"
+      "feeMonth": "2026-10",
+      "note": "501호"
     },
     {
       "id": "a9e8612aa9f01922348e",
@@ -503,7 +522,8 @@
       "memo": "모바일",
       "counterparty": "정동헌401호",
       "unit": "401",
-      "feeMonth": "2026-10"
+      "feeMonth": "2026-10",
+      "note": "401호"
     },
     {
       "id": "172dc4d9e2cfebc7ee1b",
@@ -537,7 +557,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-09",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "a7ee161a70fc01565172",
@@ -549,7 +569,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-09",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "735d76f7c41c56d4474d",
@@ -560,7 +580,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-09"
+      "feeMonth": "2026-09",
+      "note": "302호"
     },
     {
       "id": "9d50f6677a5cb7d27277",
@@ -572,7 +593,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-09",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "fc8e479f9313f695b91b",
@@ -584,7 +605,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-09",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "1b11035f013753008cc2",
@@ -596,8 +617,9 @@
       "counterparty": "06.20~09.18",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "baa1d516021fc51bd5b5",
@@ -630,7 +652,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-09"
+      "feeMonth": "2026-09",
+      "note": "501호"
     },
     {
       "id": "18e7b0cb5d82d24dff5f",
@@ -641,7 +664,8 @@
       "memo": "모바일",
       "counterparty": "정동헌(401호)",
       "unit": "401",
-      "feeMonth": "2026-09"
+      "feeMonth": "2026-09",
+      "note": "401호"
     },
     {
       "id": "acb48288da3daab13478",
@@ -675,7 +699,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-08",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "57e4a11bb5c64da4a1af",
@@ -687,7 +711,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-08",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "95c4f867d5a5c634fb3f",
@@ -699,7 +723,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-08",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "fd68f98d49f39a12dba5",
@@ -710,7 +734,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-08"
+      "feeMonth": "2026-08",
+      "note": "302호"
     },
     {
       "id": "ebc862dfe528cf8a16c5",
@@ -721,7 +746,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-08"
+      "feeMonth": "2026-08",
+      "note": "102호"
     },
     {
       "id": "2789c8b62f11cb82e47f",
@@ -755,7 +781,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-08",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "d7d2ab5aff1eb676b346",
@@ -766,7 +792,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-08"
+      "feeMonth": "2026-08",
+      "note": "501호"
     },
     {
       "id": "111d36ec28cc3b21a854",
@@ -777,7 +804,8 @@
       "memo": "모바일",
       "counterparty": "정동헌",
       "unit": "401",
-      "feeMonth": "2026-08"
+      "feeMonth": "2026-08",
+      "note": "401호"
     },
     {
       "id": "b70cbe05895d7e682247",
@@ -811,7 +839,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-07",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "cb52f2d8ebb766b416d3",
@@ -823,7 +851,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-07",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "bb09f0312e6e95727f27",
@@ -834,7 +862,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-07"
+      "feeMonth": "2026-07",
+      "note": "302호"
     },
     {
       "id": "b2e3d42c44dbcd77a39f",
@@ -846,7 +875,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-07",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "9ac0f9a5bd330b8b50f9",
@@ -857,7 +886,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-07"
+      "feeMonth": "2026-07",
+      "note": "102호"
     },
     {
       "id": "98352f476556b78f0227",
@@ -869,7 +899,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-07",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "25578c3eb0dece93cca1",
@@ -902,7 +932,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-07"
+      "feeMonth": "2026-07",
+      "note": "501호"
     },
     {
       "id": "7ab78395ccba731e4b1f",
@@ -913,7 +944,8 @@
       "memo": "모바일",
       "counterparty": "정동헌 401호",
       "unit": "401",
-      "feeMonth": "2026-07"
+      "feeMonth": "2026-07",
+      "note": "401호"
     },
     {
       "id": "2e74659feae28e1ba40f",
@@ -947,7 +979,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-06",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "22d4b87db53123b0d7d3",
@@ -959,7 +991,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-06",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "178bbba9cdf2495a1900",
@@ -971,7 +1003,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-06",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "90a57fdeaf7bf11d7187",
@@ -982,7 +1014,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-06"
+      "feeMonth": "2026-06",
+      "note": "302호"
     },
     {
       "id": "e1864ee700ee92fc5a4b",
@@ -993,7 +1026,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-06"
+      "feeMonth": "2026-06",
+      "note": "102호"
     },
     {
       "id": "f24311350076efa4c690",
@@ -1005,8 +1039,9 @@
       "counterparty": "03.21~06.19",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "150f657cdb66b7696256",
@@ -1018,7 +1053,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-06",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "f5508f1207fbffce3de7",
@@ -1051,7 +1086,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-06"
+      "feeMonth": "2026-06",
+      "note": "501호"
     },
     {
       "id": "6a5a23311f2a73dc75ac",
@@ -1062,7 +1098,8 @@
       "memo": "모바일",
       "counterparty": "정동헌(401호)",
       "unit": "401",
-      "feeMonth": "2026-06"
+      "feeMonth": "2026-06",
+      "note": "401호"
     },
     {
       "id": "fdeaf6dfcce56323f2d1",
@@ -1096,7 +1133,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-05",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "09941c57de059a3145e4",
@@ -1108,7 +1145,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-05",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "fdeecdc21b26797234ec",
@@ -1119,7 +1156,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-05"
+      "feeMonth": "2026-05",
+      "note": "302호"
     },
     {
       "id": "baf26ae946463f805416",
@@ -1131,7 +1169,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-05",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "03d2cb0e6d8cd4af4e41",
@@ -1142,7 +1180,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-05"
+      "feeMonth": "2026-05",
+      "note": "102호"
     },
     {
       "id": "5a5efe2592c5eb74e6c5",
@@ -1154,7 +1193,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-05",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "8b625d075cad2e30ac9d",
@@ -1187,7 +1226,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-05"
+      "feeMonth": "2026-05",
+      "note": "501호"
     },
     {
       "id": "bba24e3ea1b44bd7bc1e",
@@ -1198,7 +1238,8 @@
       "memo": "모바일",
       "counterparty": "정동헌(401호)",
       "unit": "401",
-      "feeMonth": "2026-05"
+      "feeMonth": "2026-05",
+      "note": "401호"
     },
     {
       "id": "dfb416d8d1cf268e390c",
@@ -1232,7 +1273,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-04",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "e56915c8e7ca6b5f3e94",
@@ -1244,7 +1285,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-04",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "59e5761bb4f07fddc7c5",
@@ -1255,7 +1296,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-04"
+      "feeMonth": "2026-04",
+      "note": "302호"
     },
     {
       "id": "dab241bb8c57777bae17",
@@ -1266,7 +1308,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-04"
+      "feeMonth": "2026-04",
+      "note": "102호"
     },
     {
       "id": "c484339b8aa63b2a8350",
@@ -1278,7 +1321,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-04",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "32bb227de9a182275bd5",
@@ -1290,7 +1333,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-04",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "33ba2724a5d3877db759",
@@ -1334,7 +1377,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-04"
+      "feeMonth": "2026-04",
+      "note": "501호"
     },
     {
       "id": "17e89f2b3a310c3e223b",
@@ -1345,7 +1389,8 @@
       "memo": "모바일",
       "counterparty": "정동헌(401호)",
       "unit": "401",
-      "feeMonth": "2026-04"
+      "feeMonth": "2026-04",
+      "note": "401호"
     },
     {
       "id": "772d78d8c5ab3826d0f8",
@@ -1356,7 +1401,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-03"
+      "feeMonth": "2026-03",
+      "note": "102호"
     },
     {
       "id": "2326aceb89c82df6a870",
@@ -1390,7 +1436,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-03",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "e5c0fb0104c69e8bdf74",
@@ -1402,7 +1448,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-03",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "4853cc34503e3376c0ff",
@@ -1414,7 +1460,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-03",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "17b764ff7e5087af78d8",
@@ -1425,7 +1471,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-03"
+      "feeMonth": "2026-03",
+      "note": "302호"
     },
     {
       "id": "58fa6e9aa418dbe343da",
@@ -1437,8 +1484,9 @@
       "counterparty": "12.20~03.20",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "18a71e20a3caed558da2",
@@ -1450,7 +1498,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-03",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "4f66ebc4b7d24c9e7d7d",
@@ -1483,7 +1531,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-03"
+      "feeMonth": "2026-03",
+      "note": "501호"
     },
     {
       "id": "41de31108516334816b5",
@@ -1494,7 +1543,8 @@
       "memo": "모바일",
       "counterparty": "정동헌(401호)",
       "unit": "401",
-      "feeMonth": "2026-03"
+      "feeMonth": "2026-03",
+      "note": "401호"
     },
     {
       "id": "c397e2ff48670b8cf726",
@@ -1527,7 +1577,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-02"
+      "feeMonth": "2026-02",
+      "note": "102호"
     },
     {
       "id": "83c6145530cda18a6bba",
@@ -1539,7 +1590,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-02",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "93440ad0f3a7c41ec01f",
@@ -1551,7 +1602,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-02",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "aa0c2eda1e4cda5f2c54",
@@ -1563,7 +1614,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-02",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "dfaea30712a200e9714a",
@@ -1574,7 +1625,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-02"
+      "feeMonth": "2026-02",
+      "note": "302호"
     },
     {
       "id": "287a5df02295c9439165",
@@ -1608,7 +1660,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-02",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "e98c95fc61f7d3b77806",
@@ -1619,7 +1671,8 @@
       "memo": "모바일",
       "counterparty": "정동헌(401호)",
       "unit": "401",
-      "feeMonth": "2026-02"
+      "feeMonth": "2026-02",
+      "note": "401호"
     },
     {
       "id": "781a9304fa75b4c4cfd4",
@@ -1630,7 +1683,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-02"
+      "feeMonth": "2026-02",
+      "note": "501호"
     },
     {
       "id": "4173b9edefedb7b92462",
@@ -1663,7 +1717,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2026-01"
+      "feeMonth": "2026-01",
+      "note": "102호"
     },
     {
       "id": "5edde4fef11f00334a11",
@@ -1675,7 +1730,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2026-01",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "50a0d20709493b17cfc9",
@@ -1687,7 +1742,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2026-01",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "81582ddbc7b964d490bf",
@@ -1698,7 +1753,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2026-01"
+      "feeMonth": "2026-01",
+      "note": "302호"
     },
     {
       "id": "fb30402eb4c277fc348d",
@@ -1710,7 +1766,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-01",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "42ffae3dbcad5aeb790c",
@@ -1722,7 +1778,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-01",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "bf766d01f3f82e164328",
@@ -1734,7 +1790,7 @@
       "counterparty": "박문자201호",
       "unit": "201",
       "feeMonth": "2026-01",
-      "note": "기존 페이지에서 2026년분 60만원 연납으로 확인"
+      "note": "201호 · 기존 페이지에서 2026년분 60만원 연납으로 확인"
     },
     {
       "id": "711048e2fc95143741fd",
@@ -1767,7 +1823,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2026-01"
+      "feeMonth": "2026-01",
+      "note": "501호"
     },
     {
       "id": "1f3e8814c9bf531d01a7",
@@ -1778,7 +1835,8 @@
       "memo": "모바일",
       "counterparty": "오순진 401호 관리비",
       "unit": "401",
-      "feeMonth": "2025-12"
+      "feeMonth": "2025-12",
+      "note": "401호"
     },
     {
       "id": "231c2d56e5407e4cc94a",
@@ -1811,7 +1869,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-12"
+      "feeMonth": "2025-12",
+      "note": "102호"
     },
     {
       "id": "b91cf383921d4f9b90fd",
@@ -1823,7 +1882,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-12",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "eb34279c8e9643831039",
@@ -1835,7 +1894,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-12",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "d5c8cbaf7430cbe43329",
@@ -1846,7 +1905,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-12"
+      "feeMonth": "2025-12",
+      "note": "302호"
     },
     {
       "id": "d0f198406c753078b5b5",
@@ -1858,7 +1918,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-12",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "c3431dcfcf98f1584bbe",
@@ -1870,8 +1930,9 @@
       "counterparty": "09.20~12.19",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "3dc1e947cbd7168e0768",
@@ -1883,7 +1944,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-12",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "255336aa388b54ae88e6",
@@ -1916,7 +1977,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-12"
+      "feeMonth": "2025-12",
+      "note": "501호"
     },
     {
       "id": "4f58a240d396f49591a5",
@@ -1927,7 +1989,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-11"
+      "feeMonth": "2025-11",
+      "note": "102호"
     },
     {
       "id": "f38afbfdec8512e27428",
@@ -1961,7 +2024,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-11",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "552e06acdb4fb65bbc9c",
@@ -1973,7 +2036,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-11",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "f18b729852d5ec2faf93",
@@ -1985,7 +2048,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-11",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "c628031571b309978aed",
@@ -1996,7 +2059,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-11"
+      "feeMonth": "2025-11",
+      "note": "302호"
     },
     {
       "id": "6547843e83b81b93280e",
@@ -2007,7 +2071,8 @@
       "memo": "모바일",
       "counterparty": "오순진 401호 관리비",
       "unit": "401",
-      "feeMonth": "2025-11"
+      "feeMonth": "2025-11",
+      "note": "401호"
     },
     {
       "id": "1566bfa433824ff59574",
@@ -2041,7 +2106,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-11",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "46be4ef56d0676d410c9",
@@ -2052,7 +2117,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-11"
+      "feeMonth": "2025-11",
+      "note": "501호"
     },
     {
       "id": "df5c1a9b647cbf64f19b",
@@ -2086,7 +2152,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-10",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "0f9381ca076f53701bab",
@@ -2098,7 +2164,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-10",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "5ca0edae6e55e9943dee",
@@ -2109,7 +2175,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-10"
+      "feeMonth": "2025-10",
+      "note": "302호"
     },
     {
       "id": "ea89936a91f7a69b6e75",
@@ -2120,7 +2187,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-10"
+      "feeMonth": "2025-10",
+      "note": "102호"
     },
     {
       "id": "03db209bf59d98abd67e",
@@ -2132,7 +2200,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-10",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "ee8970a957665953a46d",
@@ -2143,7 +2211,8 @@
       "memo": "모바일",
       "counterparty": "오순진 401호 관리비",
       "unit": "401",
-      "feeMonth": "2025-10"
+      "feeMonth": "2025-10",
+      "note": "401호"
     },
     {
       "id": "2618a84a6cbd2f018716",
@@ -2155,7 +2224,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-10",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "2106752e830bb902d529",
@@ -2188,7 +2257,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-10"
+      "feeMonth": "2025-10",
+      "note": "501호"
     },
     {
       "id": "aafc2be35a1f94e785c6",
@@ -2221,7 +2291,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-09"
+      "feeMonth": "2025-09",
+      "note": "102호"
     },
     {
       "id": "938be389c39cbb44da3d",
@@ -2233,7 +2304,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-09",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "e72b6e81d9a5598ac7c5",
@@ -2245,7 +2316,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-09",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "d47759d2968cb5101bc5",
@@ -2257,7 +2328,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-09",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "060d56154b385e159bb7",
@@ -2268,7 +2339,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-09"
+      "feeMonth": "2025-09",
+      "note": "302호"
     },
     {
       "id": "292d21b99cbaddc96e34",
@@ -2280,8 +2352,9 @@
       "counterparty": "06.21~09.19",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "3af7064eb5f959c03d4b",
@@ -2292,7 +2365,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2025-09"
+      "feeMonth": "2025-09",
+      "note": "401호"
     },
     {
       "id": "910ccdf811970f9370e5",
@@ -2304,7 +2378,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-09",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "21ea296d6ed7b17dee71",
@@ -2337,7 +2411,9 @@
       "memo": "모바일",
       "counterparty": "DB손보김용인",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "kind": "elevator_insurance",
+      "note": "승강기 보험료"
     },
     {
       "id": "44f7dbd7e0c1591341ac",
@@ -2348,7 +2424,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-09"
+      "feeMonth": "2025-09",
+      "note": "501호"
     },
     {
       "id": "321ba93a02fa57000f47",
@@ -2359,7 +2436,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-08"
+      "feeMonth": "2025-08",
+      "note": "102호"
     },
     {
       "id": "40cf02bbf8556e81768e",
@@ -2393,7 +2471,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-08",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "06232bc4948acc59b129",
@@ -2405,7 +2483,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-08",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "2aa975a9b61caae5e21c",
@@ -2417,7 +2495,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-08",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "372a9819f730f320d951",
@@ -2428,7 +2506,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-08"
+      "feeMonth": "2025-08",
+      "note": "302호"
     },
     {
       "id": "2fded768d1dc25b7394b",
@@ -2439,7 +2518,8 @@
       "memo": "모바일",
       "counterparty": "오순진",
       "unit": "401",
-      "feeMonth": "2025-08"
+      "feeMonth": "2025-08",
+      "note": "401호"
     },
     {
       "id": "db0135b58e3d0338e5d0",
@@ -2473,7 +2553,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-08",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "c8ecaab0c8b9bded055b",
@@ -2484,7 +2564,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-08"
+      "feeMonth": "2025-08",
+      "note": "501호"
     },
     {
       "id": "74c1be4f6ffd070c6123",
@@ -2495,7 +2576,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-07"
+      "feeMonth": "2025-07",
+      "note": "102호"
     },
     {
       "id": "67226bb07234f77cb180",
@@ -2529,7 +2611,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-07",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "db4350bfd7f8fde0dc1f",
@@ -2541,7 +2623,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-07",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "8273c33c893135349a74",
@@ -2553,7 +2635,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-07",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "f546ecdff672c3aff26d",
@@ -2564,7 +2646,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-07"
+      "feeMonth": "2025-07",
+      "note": "302호"
     },
     {
       "id": "9769e13328fa101b08ae",
@@ -2575,7 +2658,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2025-07"
+      "feeMonth": "2025-07",
+      "note": "401호"
     },
     {
       "id": "f8a49688125dc4052f94",
@@ -2587,7 +2671,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-07",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "a51ee816fd958ccf72ec",
@@ -2620,7 +2704,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-07"
+      "feeMonth": "2025-07",
+      "note": "102호"
     },
     {
       "id": "80c192fbcffd118927b2",
@@ -2631,7 +2716,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-07"
+      "feeMonth": "2025-07",
+      "note": "501호"
     },
     {
       "id": "5f7b0fb93edb1e68d358",
@@ -2665,7 +2751,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-06",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "af8a7b9be3d53a01a176",
@@ -2677,7 +2763,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-06",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "9cc4e0f998c067e1bc01",
@@ -2689,7 +2775,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-06",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "a7c08b0028577a4e7538",
@@ -2700,7 +2786,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-06"
+      "feeMonth": "2025-06",
+      "note": "302호"
     },
     {
       "id": "69a6b34402e50402eb82",
@@ -2712,8 +2799,9 @@
       "counterparty": "03.22~06.20",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "a4a67e3cb15768d2d271",
@@ -2724,7 +2812,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2025-06"
+      "feeMonth": "2025-06",
+      "note": "401호"
     },
     {
       "id": "6c38c77d6ab691506b27",
@@ -2758,7 +2847,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-06",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "c6d74b1de8b803dc000a",
@@ -2769,7 +2858,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-06"
+      "feeMonth": "2025-06",
+      "note": "501호"
     },
     {
       "id": "2060581ee85c0354424f",
@@ -2803,7 +2893,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-05",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "5fa27ab0fc71f3a5203e",
@@ -2815,7 +2905,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-05",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "bf6da4c2d05c2bd1120c",
@@ -2826,7 +2916,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-05"
+      "feeMonth": "2025-05",
+      "note": "302호"
     },
     {
       "id": "c2a71545547b2c431ec8",
@@ -2837,7 +2928,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-05"
+      "feeMonth": "2025-05",
+      "note": "102호"
     },
     {
       "id": "7e3031f6d1f3f156ef88",
@@ -2849,7 +2941,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-05",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "d0e4924a073b3d409242",
@@ -2860,7 +2952,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2025-05"
+      "feeMonth": "2025-05",
+      "note": "401호"
     },
     {
       "id": "3f9192fa6b5bb7ee9d53",
@@ -2872,7 +2965,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-05",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "e879c3ec9a34ba5f1a40",
@@ -2905,7 +2998,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-05"
+      "feeMonth": "2025-05",
+      "note": "501호"
     },
     {
       "id": "76912393bdbe1f786ac1",
@@ -2939,7 +3033,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-04",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "edfe1d0242dbd261f0bb",
@@ -2951,7 +3045,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-04",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "69ade0af553861f16934",
@@ -2963,7 +3057,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-04",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "ccfcaa18c14d86fc575d",
@@ -2974,7 +3068,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-04"
+      "feeMonth": "2025-04",
+      "note": "102호"
     },
     {
       "id": "c58744baed5dc65e4309",
@@ -2985,7 +3080,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-04"
+      "feeMonth": "2025-04",
+      "note": "302호"
     },
     {
       "id": "b2dc8629ab4e58947438",
@@ -2996,7 +3092,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-04"
+      "feeMonth": "2025-04",
+      "note": "501호"
     },
     {
       "id": "e54f9facaaa4cfc7e0c8",
@@ -3007,7 +3104,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2025-04"
+      "feeMonth": "2025-04",
+      "note": "401호"
     },
     {
       "id": "809fc046a5ae7e6afe25",
@@ -3051,7 +3149,9 @@
       "memo": "모바일",
       "counterparty": "이상원",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "kind": "water_tank_cleaning",
+      "note": "물탱크 청소비"
     },
     {
       "id": "3ab34e51975734152e2d",
@@ -3062,7 +3162,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-03"
+      "feeMonth": "2025-03",
+      "note": "102호"
     },
     {
       "id": "4f1bf7ce9c4e79e4751e",
@@ -3096,7 +3197,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-03",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "dcccf5702efed86a7014",
@@ -3108,7 +3209,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-03",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "d8bfe054a4eb7e06b056",
@@ -3120,7 +3221,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-03",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "ce51c447880d55c80da9",
@@ -3131,7 +3232,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-03"
+      "feeMonth": "2025-03",
+      "note": "302호"
     },
     {
       "id": "1675796ca523e2bb34b4",
@@ -3143,7 +3245,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-03",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "76e829ffdd77555b2981",
@@ -3155,8 +3257,9 @@
       "counterparty": "12.21~03.21",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "7f8bf986ba57e15c819d",
@@ -3167,7 +3270,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2025-03"
+      "feeMonth": "2025-03",
+      "note": "401호"
     },
     {
       "id": "d2dc310451d16ed9197c",
@@ -3201,7 +3305,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-03",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "c6dfe1c740a4702cdb8d",
@@ -3212,7 +3316,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-03"
+      "feeMonth": "2025-03",
+      "note": "501호"
     },
     {
       "id": "16c9c10d6574e89aee08",
@@ -3223,7 +3328,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-02"
+      "feeMonth": "2025-02",
+      "note": "102호"
     },
     {
       "id": "c91169142d743de4287d",
@@ -3257,7 +3363,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-02",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "90d26beb19c5e858d06a",
@@ -3269,7 +3375,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-02",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "512646ef479064ab9392",
@@ -3281,7 +3387,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-02",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "588e070c7562c9dfb40a",
@@ -3292,7 +3398,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-02"
+      "feeMonth": "2025-02",
+      "note": "302호"
     },
     {
       "id": "9323626bf7f890e360e1",
@@ -3303,7 +3410,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2025-02"
+      "feeMonth": "2025-02",
+      "note": "401호"
     },
     {
       "id": "262a0ed4359e0ff2f0d9",
@@ -3337,7 +3445,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-02",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "f7f8c67e57642bb49d98",
@@ -3348,7 +3456,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-02"
+      "feeMonth": "2025-02",
+      "note": "501호"
     },
     {
       "id": "ffd83838ab432d1498c7",
@@ -3359,7 +3468,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2025-02"
+      "feeMonth": "2025-02",
+      "note": "102호"
     },
     {
       "id": "b6fc74787130325c463a",
@@ -3393,7 +3503,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2025-01",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "771d4f412b728c168f72",
@@ -3405,7 +3515,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2025-01",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "c8a2fd58b1dc7ca87e21",
@@ -3416,7 +3526,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2025-01"
+      "feeMonth": "2025-01",
+      "note": "302호"
     },
     {
       "id": "2e08f71812d2d3c8bff7",
@@ -3426,8 +3537,10 @@
       "amount": 50000,
       "memo": "모바일",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null
+      "unit": "402",
+      "feeMonth": null,
+      "note": "402호 관리비 50,000원 오환불 · 2026-10-08 회수 입금",
+      "kind": "expense_refund_original"
     },
     {
       "id": "a02d0b2c3d455c366c8b",
@@ -3439,7 +3552,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-01",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "1ebe7e60c5faa6849cf9",
@@ -3450,7 +3563,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2025-01"
+      "feeMonth": "2025-01",
+      "note": "401호"
     },
     {
       "id": "4719c0edd7657be425e9",
@@ -3462,7 +3576,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-01",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "7e1248211c996f35fdff",
@@ -3506,7 +3620,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2025-01"
+      "feeMonth": "2025-01",
+      "note": "501호"
     },
     {
       "id": "849766003fe78c610601",
@@ -3540,7 +3655,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2024-12",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "aebd8d11dfb8180eadb4",
@@ -3552,7 +3667,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2024-12",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "74a12d0001dccd985d6d",
@@ -3563,7 +3678,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2024-12"
+      "feeMonth": "2024-12",
+      "note": "302호"
     },
     {
       "id": "751ab5c202d6d9e09f3f",
@@ -3574,7 +3690,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2024-12"
+      "feeMonth": "2024-12",
+      "note": "102호"
     },
     {
       "id": "b7f69df5c155736635c8",
@@ -3586,7 +3703,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2024-12",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "798a06e4d74ad35ed638",
@@ -3598,8 +3715,9 @@
       "counterparty": "09.21~12.20",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "88a06b90d8c603d531da",
@@ -3610,7 +3728,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2024-12"
+      "feeMonth": "2024-12",
+      "note": "401호"
     },
     {
       "id": "8c7ab9a0d17359acc3cc",
@@ -3622,7 +3741,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-12",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "b718dd178c8eb6780bc8",
@@ -3656,7 +3775,7 @@
       "counterparty": "박문자(201호)",
       "unit": "201",
       "feeMonth": "2025-01",
-      "note": "기존 페이지에서 2025년분 60만원 연납으로 확인"
+      "note": "201호 · 기존 페이지에서 2025년분 60만원 연납으로 확인"
     },
     {
       "id": "e71ad0bdca82e133da05",
@@ -3667,7 +3786,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2024-12"
+      "feeMonth": "2024-12",
+      "note": "501호"
     },
     {
       "id": "064399c8ed8f76fc772b",
@@ -3678,7 +3798,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2024-11"
+      "feeMonth": "2024-11",
+      "note": "501호"
     },
     {
       "id": "06e57cd086b546178014",
@@ -3711,7 +3832,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2024-11"
+      "feeMonth": "2024-11",
+      "note": "102호"
     },
     {
       "id": "7c9d335ed8303c708f92",
@@ -3723,7 +3845,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2024-11",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "bbd6a55188fb547959ce",
@@ -3735,7 +3857,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2024-11",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "bbbf7b5ad2daea743214",
@@ -3747,7 +3869,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2024-11",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "56f959f64add58e0a9b8",
@@ -3758,7 +3880,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2024-11"
+      "feeMonth": "2024-11",
+      "note": "302호"
     },
     {
       "id": "0812167dabc996254c23",
@@ -3769,7 +3892,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2024-11"
+      "feeMonth": "2024-11",
+      "note": "401호"
     },
     {
       "id": "363948e95363c03a6cf8",
@@ -3781,7 +3905,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-11",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "cd76c1c5bbf812267c43",
@@ -3815,7 +3939,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2024-11",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "d2cafdc25cef701224fa",
@@ -3837,7 +3961,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2024-10"
+      "feeMonth": "2024-10",
+      "note": "102호"
     },
     {
       "id": "c6ad36c190b742159671",
@@ -3849,7 +3974,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2024-10",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "183732fe7f41bbeb71d9",
@@ -3861,7 +3986,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2024-10",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "5b290d0a465eaa30b2fa",
@@ -3873,7 +3998,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2024-10",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "302fc7ebbd8419084d4b",
@@ -3884,7 +4009,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2024-10"
+      "feeMonth": "2024-10",
+      "note": "302호"
     },
     {
       "id": "b5de35e1635302116794",
@@ -3895,7 +4021,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2024-10"
+      "feeMonth": "2024-10",
+      "note": "401호"
     },
     {
       "id": "2e7490a7a285593cd467",
@@ -3907,7 +4034,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-10",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "5df0b57b59015b4eef11",
@@ -3940,7 +4067,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2024-10"
+      "feeMonth": "2024-10",
+      "note": "501호"
     },
     {
       "id": "75746545db334ee424c1",
@@ -3952,7 +4080,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2024-09",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "a13fb126f5436d2a29af",
@@ -3996,7 +4124,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2024-09"
+      "feeMonth": "2024-09",
+      "note": "102호"
     },
     {
       "id": "e556f189d7ad570367a3",
@@ -4008,7 +4137,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2024-09",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "cdbebf82a04da4a3b545",
@@ -4020,7 +4149,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2024-09",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "41ca73705f2c5a5ddabd",
@@ -4031,7 +4160,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2024-09"
+      "feeMonth": "2024-09",
+      "note": "302호"
     },
     {
       "id": "0c5789dca364db122567",
@@ -4043,8 +4173,9 @@
       "counterparty": "06.22~09.20",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "56e74f62f6c651cf941d",
@@ -4055,7 +4186,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2024-09"
+      "feeMonth": "2024-09",
+      "note": "401호"
     },
     {
       "id": "59c21611685468a5fec4",
@@ -4066,7 +4198,9 @@
       "memo": "모바일",
       "counterparty": "DB손보김용인",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "kind": "elevator_insurance",
+      "note": "승강기 보험료"
     },
     {
       "id": "dd323f329e57a9014c0f",
@@ -4078,8 +4212,9 @@
       "counterparty": "[식별번호 생략]",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "원본 식별번호는 제외; 거래 귀속 확인 필요"
+      "status": "confirmed",
+      "note": "엘리베이터 자동이체 실패 반환 · 해당 출금과 상계",
+      "kind": "transfer_return"
     },
     {
       "id": "708f0ee05ab8127ccf99",
@@ -4090,7 +4225,8 @@
       "memo": "자동이체",
       "counterparty": "012.티케이엘리",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "note": "엘리베이터 자동이체 실패 · 반환 입금과 상계"
     },
     {
       "id": "baef367cf9b6ecff1d5b",
@@ -4102,8 +4238,9 @@
       "counterparty": "[식별번호 생략]",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "원본 식별번호는 제외; 거래 귀속 확인 필요"
+      "status": "confirmed",
+      "note": "엘리베이터 자동이체 실패 반환 · 해당 출금과 상계",
+      "kind": "transfer_return"
     },
     {
       "id": "fbfd101015fa6cb08cea",
@@ -4114,7 +4251,8 @@
       "memo": "자동이체",
       "counterparty": "012.티케이엘리",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "note": "엘리베이터 자동이체 실패 · 반환 입금과 상계"
     },
     {
       "id": "eb54771fac2d5c853a7b",
@@ -4159,7 +4297,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-09",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "9f4c77310d0159c71f5b",
@@ -4171,7 +4309,9 @@
       "counterparty": "한대희",
       "unit": null,
       "feeMonth": null,
-      "status": "review"
+      "status": "confirmed",
+      "kind": "expense_refund",
+      "note": "2024-07-21 소방협회 비용 50,000원 환불 입금"
     },
     {
       "id": "a2d7dd336f7f045a3f87",
@@ -4182,7 +4322,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2024-09"
+      "feeMonth": "2024-09",
+      "note": "501호"
     },
     {
       "id": "7374c1f13c9a4d5a102a",
@@ -4194,7 +4335,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2024-08",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "de0f68fa7184505a69cd",
@@ -4206,7 +4347,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2024-08",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "ec11789f74c761460afb",
@@ -4217,7 +4358,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2024-08"
+      "feeMonth": "2024-08",
+      "note": "302호"
     },
     {
       "id": "90d995fd0ad3c08dfb51",
@@ -4228,7 +4370,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2024-08"
+      "feeMonth": "2024-08",
+      "note": "102호"
     },
     {
       "id": "8e07b45c3125a289cf18",
@@ -4239,7 +4382,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2024-08"
+      "feeMonth": "2024-08",
+      "note": "401호"
     },
     {
       "id": "b568d0529556410eeb05",
@@ -4251,8 +4395,9 @@
       "counterparty": "[식별번호 생략]",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "원본 식별번호는 제외; 거래 귀속 확인 필요"
+      "status": "confirmed",
+      "note": "엘리베이터 자동이체 실패 반환 · 해당 출금과 상계",
+      "kind": "transfer_return"
     },
     {
       "id": "b527d1c4d1c8cb02ed85",
@@ -4275,7 +4420,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-08",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "dc13a302c037e49971b9",
@@ -4287,8 +4432,9 @@
       "counterparty": "[식별번호 생략]",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "원본 식별번호는 제외; 거래 귀속 확인 필요"
+      "status": "confirmed",
+      "note": "엘리베이터 자동이체 실패 반환 · 해당 출금과 상계",
+      "kind": "transfer_return"
     },
     {
       "id": "7d52fec8cc62188b17ce",
@@ -4299,7 +4445,8 @@
       "memo": "자동이체",
       "counterparty": "011.티케이",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "note": "엘리베이터 자동이체 실패 · 반환 입금과 상계"
     },
     {
       "id": "1ab7c5909c68fb4560c1",
@@ -4354,7 +4501,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2024-08"
+      "feeMonth": "2024-08",
+      "note": "102호"
     },
     {
       "id": "6aedfe86dd4879a06eac",
@@ -4365,7 +4513,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2024-08"
+      "feeMonth": "2024-08",
+      "note": "501호"
     },
     {
       "id": "4982bb6cb36b94df6938",
@@ -4377,7 +4526,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2024-07",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "39c96a779887ea00f149",
@@ -4389,7 +4538,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2024-07",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "5f2c4099b9a591591b41",
@@ -4401,7 +4550,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2024-07",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "be77bfb34154f18f0119",
@@ -4412,7 +4561,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2024-07"
+      "feeMonth": "2024-07",
+      "note": "302호"
     },
     {
       "id": "62a432cf04687958b55b",
@@ -4423,7 +4573,9 @@
       "memo": "모바일",
       "counterparty": "소방협회_한대",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "kind": "refunded_expense",
+      "note": "소방협회 비용 · 2024-09-10 전액 환불"
     },
     {
       "id": "a5d673ca68cef6f135ff",
@@ -4434,7 +4586,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2024-07"
+      "feeMonth": "2024-07",
+      "note": "401호"
     },
     {
       "id": "304dcb8261b36d11833b",
@@ -4446,7 +4599,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-07",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "c2e42b845c8dffafb88d",
@@ -4457,7 +4610,9 @@
       "memo": "모바일",
       "counterparty": "김용인",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "kind": "elevator_expense_reimbursement",
+      "note": "승강기 관리비 대납금 정산 · 다른 계좌에서 먼저 납부한 비용"
     },
     {
       "id": "50fb75a85ce23f9f8f23",
@@ -4469,8 +4624,9 @@
       "counterparty": "[식별번호 생략]",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "원본 식별번호는 제외; 거래 귀속 확인 필요"
+      "status": "confirmed",
+      "note": "엘리베이터 자동이체 실패 반환 · 해당 출금과 상계",
+      "kind": "transfer_return"
     },
     {
       "id": "d444b1a5a09ce328ebfe",
@@ -4493,8 +4649,9 @@
       "counterparty": "[식별번호 생략]",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "원본 식별번호는 제외; 거래 귀속 확인 필요"
+      "status": "confirmed",
+      "note": "엘리베이터 자동이체 실패 반환 · 해당 출금과 상계",
+      "kind": "transfer_return"
     },
     {
       "id": "07e8669709c37fba8b26",
@@ -4505,7 +4662,8 @@
       "memo": "자동이체",
       "counterparty": "011.티케이",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "note": "엘리베이터 자동이체 실패 · 반환 입금과 상계"
     },
     {
       "id": "4d3b3347db335063ba6d",
@@ -4549,7 +4707,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2024-07"
+      "feeMonth": "2024-07",
+      "note": "102호"
     },
     {
       "id": "e7d4374b5c4b2b2bbfe7",
@@ -4560,7 +4719,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2024-07"
+      "feeMonth": "2024-07",
+      "note": "501호"
     },
     {
       "id": "f7b7a68f4eb2dddfae46",
@@ -4572,7 +4732,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2024-06",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "2038940f1af50fab32f5",
@@ -4583,7 +4743,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2024-06"
+      "feeMonth": "2024-06",
+      "note": "501호"
     },
     {
       "id": "430ea9b140552d6e9c98",
@@ -4595,7 +4756,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2024-06",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "41b6649db75ae658b3de",
@@ -4607,7 +4768,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2024-06",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "bb0b89a4237ea3c3b047",
@@ -4618,7 +4779,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2024-06"
+      "feeMonth": "2024-06",
+      "note": "302호"
     },
     {
       "id": "d812421ce8221caa31d3",
@@ -4630,8 +4792,9 @@
       "counterparty": "03.23~06.21",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "dc3cff81a0e71bebb488",
@@ -4642,7 +4805,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2024-06"
+      "feeMonth": "2024-06",
+      "note": "401호"
     },
     {
       "id": "4be77d27e3442bec17e4",
@@ -4653,7 +4817,9 @@
       "memo": "모바일",
       "counterparty": "배준성",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "kind": "pump_replacement",
+      "note": "물펌프 교체비 · 공용 설비 유지관리 비용"
     },
     {
       "id": "9695b5f99b262cd78f35",
@@ -4698,7 +4864,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-06",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "af8d72770e5ac9124e3a",
@@ -4720,7 +4886,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "김정완",
       "unit": "102",
-      "feeMonth": "2024-05"
+      "feeMonth": "2024-05",
+      "note": "102호"
     },
     {
       "id": "50bd2f3ee16444676e41",
@@ -4732,7 +4899,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2024-05",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "9add8bae3ec34871fad4",
@@ -4744,7 +4911,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2024-05",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "f78d83fe5d190ff67b03",
@@ -4755,7 +4922,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2024-05"
+      "feeMonth": "2024-05",
+      "note": "302호"
     },
     {
       "id": "a0854c149de9ee8c1e92",
@@ -4766,7 +4934,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "임기성",
       "unit": "501",
-      "feeMonth": "2024-05"
+      "feeMonth": "2024-05",
+      "note": "501호"
     },
     {
       "id": "5714d4e7dc6cf17910ee",
@@ -4778,7 +4947,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2024-05",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "60e76148f43ab32e74aa",
@@ -4789,7 +4958,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2024-05"
+      "feeMonth": "2024-05",
+      "note": "401호"
     },
     {
       "id": "8114fd44ee88ca3eead4",
@@ -4801,7 +4971,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-05",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "d3f9aa4df696b0ae769e",
@@ -4813,8 +4983,9 @@
       "counterparty": "[식별번호 생략]",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "원본 식별번호는 제외; 거래 귀속 확인 필요"
+      "status": "confirmed",
+      "note": "엘리베이터 자동이체 실패 반환 · 해당 출금과 상계",
+      "kind": "transfer_return"
     },
     {
       "id": "7022cf78370e56c58d64",
@@ -4825,7 +4996,8 @@
       "memo": "자동이체",
       "counterparty": "012.티케이",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "note": "엘리베이터 자동이체 실패 · 반환 입금과 상계"
     },
     {
       "id": "700ef97927f95b07253c",
@@ -4837,8 +5009,9 @@
       "counterparty": "네이버페이",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "계좌 확인용 1원 입금 · 관리비와 무관",
+      "kind": "account_verification"
     },
     {
       "id": "432c4443abe669d16575",
@@ -4850,8 +5023,9 @@
       "counterparty": "[식별번호 생략]",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "원본 식별번호는 제외; 거래 귀속 확인 필요"
+      "status": "confirmed",
+      "note": "엘리베이터 자동이체 실패 반환 · 해당 출금과 상계",
+      "kind": "transfer_return"
     },
     {
       "id": "1ea64247c982daa79c17",
@@ -4873,7 +5047,8 @@
       "memo": "자동이체",
       "counterparty": "012.티케이",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "note": "엘리베이터 자동이체 실패 · 반환 입금과 상계"
     },
     {
       "id": "8f150f9dd57c4320ee85",
@@ -4906,7 +5081,8 @@
       "memo": "타행인터넷뱅킹",
       "counterparty": "501호임기성",
       "unit": "501",
-      "feeMonth": "2024-04"
+      "feeMonth": "2024-04",
+      "note": "501호"
     },
     {
       "id": "771864ca9511ce920060",
@@ -4918,7 +5094,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2024-04",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "402호"
     },
     {
       "id": "e13b138a7ab0f258ca8a",
@@ -4930,7 +5106,7 @@
       "counterparty": "박옥자",
       "unit": "101",
       "feeMonth": "2024-04",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "101호"
     },
     {
       "id": "f00efe92c6e189f5f9d3",
@@ -4942,7 +5118,7 @@
       "counterparty": "정용복",
       "unit": "202",
       "feeMonth": "2024-04",
-      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
+      "note": "202호"
     },
     {
       "id": "c9c26e805dee062d0877",
@@ -4953,7 +5129,8 @@
       "memo": "인터넷뱅킹",
       "counterparty": "302호",
       "unit": "302",
-      "feeMonth": "2024-04"
+      "feeMonth": "2024-04",
+      "note": "302호"
     },
     {
       "id": "97befb5a737822765568",
@@ -4964,7 +5141,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2024-04"
+      "feeMonth": "2024-04",
+      "note": "401호"
     },
     {
       "id": "e5beb7273071d29dd9c9",
@@ -4986,7 +5164,9 @@
       "memo": "모바일",
       "counterparty": "원종성",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "kind": "cleaning_service",
+      "note": "건물 청소비 2개월분 · 월 70,000원 × 2"
     },
     {
       "id": "75bfb8f8eda381b8cf58",
@@ -4997,7 +5177,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "수팰리스102호",
       "unit": "102",
-      "feeMonth": "2024-04"
+      "feeMonth": "2024-04",
+      "note": "102호"
     },
     {
       "id": "11d7d36d7609d4ba06ad",
@@ -5008,7 +5189,9 @@
       "memo": "모바일",
       "counterparty": "한전",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "kind": "common_electricity",
+      "note": "공용전기료"
     },
     {
       "id": "264443bca84f89f48194",
@@ -5020,8 +5203,9 @@
       "counterparty": "[식별번호 생략]",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "원본 식별번호는 제외; 거래 귀속 확인 필요"
+      "status": "confirmed",
+      "note": "엘리베이터 자동이체 실패 반환 · 해당 출금과 상계",
+      "kind": "transfer_return"
     },
     {
       "id": "1fe0ad6ddeaa60ca51c7",
@@ -5032,7 +5216,8 @@
       "memo": "자동이체",
       "counterparty": "011.티케이",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "note": "엘리베이터 자동이체 실패 · 반환 입금과 상계"
     },
     {
       "id": "0e3cc79aec5d571c051c",
@@ -5044,7 +5229,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-04",
-      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
+      "note": "301호"
     },
     {
       "id": "2f78aca0c47e834aa2ec",
@@ -5067,8 +5252,9 @@
       "counterparty": "[식별번호 생략]",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "원본 식별번호는 제외; 거래 귀속 확인 필요"
+      "status": "confirmed",
+      "note": "엘리베이터 자동이체 실패 반환 · 해당 출금과 상계",
+      "kind": "transfer_return"
     },
     {
       "id": "1f56331b9d12d1e93d1f",
@@ -5079,7 +5265,8 @@
       "memo": "자동이체",
       "counterparty": "011.티케이",
       "unit": null,
-      "feeMonth": null
+      "feeMonth": null,
+      "note": "엘리베이터 자동이체 실패 · 반환 입금과 상계"
     },
     {
       "id": "ac8164aecab5aed01fc6",
@@ -5090,7 +5277,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "402호",
       "unit": "402",
-      "feeMonth": "2024-03"
+      "feeMonth": "2024-03",
+      "note": "402호"
     },
     {
       "id": "90e456d887c3b981b721",
@@ -5101,7 +5289,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "101호",
       "unit": "101",
-      "feeMonth": "2024-03"
+      "feeMonth": "2024-03",
+      "note": "101호"
     },
     {
       "id": "1e04ad6f7481e700a4ad",
@@ -5112,7 +5301,8 @@
       "memo": "모바일",
       "counterparty": "401호 오순진 관리비",
       "unit": "401",
-      "feeMonth": "2024-03"
+      "feeMonth": "2024-03",
+      "note": "401호"
     },
     {
       "id": "0255f1585690ee6ecee0",
@@ -5123,7 +5313,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "202호",
       "unit": "202",
-      "feeMonth": "2024-03"
+      "feeMonth": "2024-03",
+      "note": "202호"
     },
     {
       "id": "9dd3e3d89652a818335b",
@@ -5134,7 +5325,8 @@
       "memo": "타행모바일뱅킹",
       "counterparty": "302호 박현수",
       "unit": "302",
-      "feeMonth": "2024-03"
+      "feeMonth": "2024-03",
+      "note": "302호"
     },
     {
       "id": "9750351ef3facca0a707",
@@ -5146,8 +5338,9 @@
       "counterparty": "03.19~03.22",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "통장 이자 입금 · 관리비 납입과 무관",
+      "kind": "interest"
     },
     {
       "id": "737859b19bbf3d18fa02",
@@ -5159,8 +5352,10 @@
       "counterparty": "한대희(관리비 이체",
       "unit": null,
       "feeMonth": null,
-      "status": "review",
-      "note": "선납·보충 납부 가능성이 있어 대상 월 배분 확인 필요"
+      "status": "confirmed",
+      "note": "관리 인수 시 이전 관리인으로부터 이관받은 기존 자금",
+      "kind": "management_handover"
     }
-  ]
+  ],
+  "sourceFileUpdatedAt": "2027-01-02T11:49:18+09:00"
 }
