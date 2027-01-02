@@ -67,9 +67,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-12",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "d44750854512899f46c2",
@@ -228,9 +228,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-11",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "0f4ea31fc2763058e692",
@@ -363,9 +363,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-10",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "2ec73282e1e74dc6d3f3",
@@ -547,9 +547,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-09",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "735d76f7c41c56d4474d",
@@ -685,9 +685,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-08",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "95c4f867d5a5c634fb3f",
@@ -821,9 +821,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-07",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "bb09f0312e6e95727f27",
@@ -945,9 +945,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-06",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "22d4b87db53123b0d7d3",
@@ -1094,9 +1094,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-05",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "09941c57de059a3145e4",
@@ -1230,9 +1230,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-04",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "e56915c8e7ca6b5f3e94",
@@ -1412,9 +1412,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-03",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "17b764ff7e5087af78d8",
@@ -1537,9 +1537,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-02",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "93440ad0f3a7c41ec01f",
@@ -1685,9 +1685,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2026-01",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "81582ddbc7b964d490bf",
@@ -1821,9 +1821,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-12",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "eb34279c8e9643831039",
@@ -1983,9 +1983,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-11",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "c628031571b309978aed",
@@ -2084,9 +2084,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-10",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "0f9381ca076f53701bab",
@@ -2255,9 +2255,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-09",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "060d56154b385e159bb7",
@@ -2391,9 +2391,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-08",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "06232bc4948acc59b129",
@@ -2551,9 +2551,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-07",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "f546ecdff672c3aff26d",
@@ -2663,9 +2663,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-06",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "af8a7b9be3d53a01a176",
@@ -2813,9 +2813,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-05",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "bf6da4c2d05c2bd1120c",
@@ -2949,9 +2949,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-04",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "69ade0af553861f16934",
@@ -3106,9 +3106,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-03",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "d8bfe054a4eb7e06b056",
@@ -3255,9 +3255,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-02",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "90d26beb19c5e858d06a",
@@ -3391,9 +3391,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2025-01",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "771d4f412b728c168f72",
@@ -3538,9 +3538,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2024-12",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "aebd8d11dfb8180eadb4",
@@ -3733,9 +3733,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2024-11",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "bbbf7b5ad2daea743214",
@@ -3859,9 +3859,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2024-10",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "5b290d0a465eaa30b2fa",
@@ -4006,9 +4006,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2024-09",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "cdbebf82a04da4a3b545",
@@ -4204,9 +4204,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2024-08",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "ec11789f74c761460afb",
@@ -4387,9 +4387,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2024-07",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "5f2c4099b9a591591b41",
@@ -4605,9 +4605,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2024-06",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "bb0b89a4237ea3c3b047",
@@ -4730,9 +4730,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2024-05",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "9add8bae3ec34871fad4",
@@ -4940,9 +4940,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "정용복",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "202",
+      "feeMonth": "2024-04",
+      "note": "기존 월별 납부표의 날짜·금액과 101·302호 입금 대조 후 202호로 확인"
     },
     {
       "id": "c9c26e805dee062d0877",
