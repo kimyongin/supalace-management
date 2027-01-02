@@ -117,6 +117,15 @@ def main() -> None:
     args = parser.parse_args()
 
     imported = normalize(load_rows(args.input))
+    allocations_path = Path(__file__).resolve().parents[1] / "data" / "allocations.json"
+    if allocations_path.exists():
+        allocations = json.loads(allocations_path.read_text(encoding="utf-8"))
+        for item in imported:
+            override = allocations.get(item["id"])
+            if override:
+                item.update({key: value for key, value in override.items() if key != "status"})
+                if override.get("status") == "confirmed":
+                    item.pop("status", None)
     existing = json.loads(args.merge.read_text(encoding="utf-8")) if args.merge and args.merge.exists() else {}
     by_id = {item["id"]: item for item in existing.get("transactions", [])}
     by_id.update({item["id"]: item for item in imported})
