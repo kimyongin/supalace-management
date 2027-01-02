@@ -55,9 +55,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-12",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "9873515cfe2a1514ff37",
@@ -90,9 +90,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2026-12",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "8df6ac2f6e5fde8165ce",
@@ -113,9 +113,9 @@
       "amount": 50000,
       "memo": "타행모바일뱅킹",
       "counterparty": "박성재",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "301",
+      "feeMonth": "2026-12",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "c87ac99ef7c79e9fdaf8",
@@ -204,9 +204,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2026-11",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "923191e52e5ac1295c35",
@@ -216,9 +216,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-11",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "0b4fd0b0d52f81f9f443",
@@ -262,9 +262,9 @@
       "amount": 50000,
       "memo": "타행모바일뱅킹",
       "counterparty": "박성재",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "301",
+      "feeMonth": "2026-11",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "7245b59760379bca23e2",
@@ -351,9 +351,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-10",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "87d7dd462d5f4ba3ca9d",
@@ -397,9 +397,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2026-10",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "c53d08fde9b8ab18e9c0",
@@ -409,9 +409,9 @@
       "amount": 50000,
       "memo": "타행모바일뱅킹",
       "counterparty": "박성재",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "301",
+      "feeMonth": "2026-10",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "bc75e3cef5d8c27819fd",
@@ -465,9 +465,10 @@
       "amount": 50000,
       "memo": "타행모바일뱅킹",
       "counterparty": "김용인",
-      "unit": null,
+      "unit": "402",
       "feeMonth": null,
-      "status": "review"
+      "status": "review",
+      "note": "402호 입금자 확인; 관리비 대상 월 확인 필요"
     },
     {
       "id": "421192d032e9a655eef1",
@@ -534,9 +535,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-09",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "a7ee161a70fc01565172",
@@ -571,7 +572,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-09",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "fc8e479f9313f695b91b",
@@ -583,7 +584,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-09",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "1b11035f013753008cc2",
@@ -672,9 +673,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2026-08",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "57e4a11bb5c64da4a1af",
@@ -696,9 +697,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-08",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "fd68f98d49f39a12dba5",
@@ -754,7 +755,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-08",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "d7d2ab5aff1eb676b346",
@@ -808,9 +809,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-07",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "cb52f2d8ebb766b416d3",
@@ -843,9 +844,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2026-07",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "9ac0f9a5bd330b8b50f9",
@@ -868,7 +869,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-07",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "25578c3eb0dece93cca1",
@@ -956,9 +957,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2026-06",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "178bbba9cdf2495a1900",
@@ -968,9 +969,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-06",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "90a57fdeaf7bf11d7187",
@@ -1017,7 +1018,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-06",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "f5508f1207fbffce3de7",
@@ -1105,9 +1106,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-05",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "fdeecdc21b26797234ec",
@@ -1128,9 +1129,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2026-05",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "03d2cb0e6d8cd4af4e41",
@@ -1153,7 +1154,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-05",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "8b625d075cad2e30ac9d",
@@ -1241,9 +1242,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-04",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "59e5761bb4f07fddc7c5",
@@ -1275,9 +1276,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2026-04",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "32bb227de9a182275bd5",
@@ -1289,7 +1290,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-04",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "33ba2724a5d3877db759",
@@ -1387,9 +1388,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-03",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "e5c0fb0104c69e8bdf74",
@@ -1399,9 +1400,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2026-03",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "4853cc34503e3376c0ff",
@@ -1449,7 +1450,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-03",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "4f66ebc4b7d24c9e7d7d",
@@ -1548,9 +1549,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-02",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "aa0c2eda1e4cda5f2c54",
@@ -1560,9 +1561,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2026-02",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "dfaea30712a200e9714a",
@@ -1607,7 +1608,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-02",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "e98c95fc61f7d3b77806",
@@ -1672,9 +1673,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2026-01",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "50a0d20709493b17cfc9",
@@ -1709,7 +1710,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2026-01",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "42ffae3dbcad5aeb790c",
@@ -1721,7 +1722,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2026-01",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "bf766d01f3f82e164328",
@@ -1832,9 +1833,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-12",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "d5c8cbaf7430cbe43329",
@@ -1857,7 +1858,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-12",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "c3431dcfcf98f1584bbe",
@@ -1882,7 +1883,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-12",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "255336aa388b54ae88e6",
@@ -1958,9 +1959,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2025-11",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "552e06acdb4fb65bbc9c",
@@ -1970,9 +1971,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-11",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "f18b729852d5ec2faf93",
@@ -2040,7 +2041,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-11",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "46be4ef56d0676d410c9",
@@ -2095,9 +2096,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-10",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "5ca0edae6e55e9943dee",
@@ -2129,9 +2130,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2025-10",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "ee8970a957665953a46d",
@@ -2154,7 +2155,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-10",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "2106752e830bb902d529",
@@ -2230,9 +2231,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2025-09",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "e72b6e81d9a5598ac7c5",
@@ -2242,9 +2243,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-09",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "d47759d2968cb5101bc5",
@@ -2303,7 +2304,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-09",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "21ea296d6ed7b17dee71",
@@ -2402,9 +2403,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2025-08",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "2aa975a9b61caae5e21c",
@@ -2414,9 +2415,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-08",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "372a9819f730f320d951",
@@ -2472,7 +2473,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-08",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "c8ecaab0c8b9bded055b",
@@ -2526,9 +2527,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2025-07",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "db4350bfd7f8fde0dc1f",
@@ -2538,9 +2539,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-07",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "8273c33c893135349a74",
@@ -2586,7 +2587,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-07",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "a51ee816fd958ccf72ec",
@@ -2674,9 +2675,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-06",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "9cc4e0f998c067e1bc01",
@@ -2686,9 +2687,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2025-06",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "a7c08b0028577a4e7538",
@@ -2757,7 +2758,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-06",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "c6d74b1de8b803dc000a",
@@ -2800,9 +2801,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-05",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "5fa27ab0fc71f3a5203e",
@@ -2846,9 +2847,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2025-05",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "d0e4924a073b3d409242",
@@ -2871,7 +2872,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-05",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "e879c3ec9a34ba5f1a40",
@@ -2936,9 +2937,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2025-04",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "edfe1d0242dbd261f0bb",
@@ -2960,9 +2961,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-04",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "ccfcaa18c14d86fc575d",
@@ -3093,9 +3094,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2025-03",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "dcccf5702efed86a7014",
@@ -3117,9 +3118,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-03",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "ce51c447880d55c80da9",
@@ -3140,9 +3141,9 @@
       "amount": 50000,
       "memo": "타행모바일뱅킹",
       "counterparty": "박성재",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "301",
+      "feeMonth": "2025-03",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "76e829ffdd77555b2981",
@@ -3198,9 +3199,9 @@
       "amount": 50000,
       "memo": "타행모바일뱅킹",
       "counterparty": "박성재",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "301",
+      "feeMonth": "2025-03",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "c6dfe1c740a4702cdb8d",
@@ -3266,9 +3267,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2025-02",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "512646ef479064ab9392",
@@ -3278,9 +3279,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-02",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "588e070c7562c9dfb40a",
@@ -3336,7 +3337,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-02",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "f7f8c67e57642bb49d98",
@@ -3402,9 +3403,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2025-01",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "c8a2fd58b1dc7ca87e21",
@@ -3438,7 +3439,7 @@
       "counterparty": "김용인",
       "unit": "402",
       "feeMonth": "2025-01",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "1ebe7e60c5faa6849cf9",
@@ -3461,7 +3462,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2025-01",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "7e1248211c996f35fdff",
@@ -3549,9 +3550,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2024-12",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "74a12d0001dccd985d6d",
@@ -3583,9 +3584,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2024-12",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "798a06e4d74ad35ed638",
@@ -3621,7 +3622,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-12",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "b718dd178c8eb6780bc8",
@@ -3720,9 +3721,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2024-11",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "bbd6a55188fb547959ce",
@@ -3744,9 +3745,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2024-11",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "56f959f64add58e0a9b8",
@@ -3780,7 +3781,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-11",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "cd76c1c5bbf812267c43",
@@ -3812,9 +3813,9 @@
       "amount": 50000,
       "memo": "타행모바일뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2024-11",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "d2cafdc25cef701224fa",
@@ -3846,9 +3847,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2024-10",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "183732fe7f41bbeb71d9",
@@ -3870,9 +3871,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2024-10",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "302fc7ebbd8419084d4b",
@@ -3906,7 +3907,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-10",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "5df0b57b59015b4eef11",
@@ -3949,9 +3950,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2024-09",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "a13fb126f5436d2a29af",
@@ -4017,9 +4018,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2024-09",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "41ca73705f2c5a5ddabd",
@@ -4158,7 +4159,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-09",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "9f4c77310d0159c71f5b",
@@ -4191,9 +4192,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2024-08",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "de0f68fa7184505a69cd",
@@ -4274,7 +4275,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-08",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "dc13a302c037e49971b9",
@@ -4374,9 +4375,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2024-07",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "39c96a779887ea00f149",
@@ -4398,9 +4399,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2024-07",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "be77bfb34154f18f0119",
@@ -4445,7 +4446,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-07",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "c2e42b845c8dffafb88d",
@@ -4569,9 +4570,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2024-06",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "2038940f1af50fab32f5",
@@ -4592,9 +4593,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2024-06",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "41b6649db75ae658b3de",
@@ -4697,7 +4698,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-06",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "af8d72770e5ac9124e3a",
@@ -4741,9 +4742,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2024-05",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "f78d83fe5d190ff67b03",
@@ -4775,9 +4776,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2024-05",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "60e76148f43ab32e74aa",
@@ -4800,7 +4801,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-05",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "d3f9aa4df696b0ae769e",
@@ -4915,9 +4916,9 @@
       "amount": 50000,
       "memo": "인터넷뱅킹",
       "counterparty": "김용인",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "402",
+      "feeMonth": "2024-04",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "e13b138a7ab0f258ca8a",
@@ -4927,9 +4928,9 @@
       "amount": 50000,
       "memo": "펌뱅킹 이체",
       "counterparty": "박옥자",
-      "unit": null,
-      "feeMonth": null,
-      "status": "review"
+      "unit": "101",
+      "feeMonth": "2024-04",
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "f00efe92c6e189f5f9d3",
@@ -5043,7 +5044,7 @@
       "counterparty": "박성재",
       "unit": "301",
       "feeMonth": "2024-04",
-      "note": "기존 페이지의 호수별 입금액·입금일과 일치"
+      "note": "입금자와 호수는 관리자 제공 매핑으로 확인"
     },
     {
       "id": "2f78aca0c47e834aa2ec",
