@@ -31,3 +31,7 @@ python tools/import_shinhan_txt.py statement.txt --merge data/ledger.json --outp
 ## Pages
 
 저장소 Settings → Pages의 Source를 **GitHub Actions**로 설정합니다. 첫 배포가 완료되면 Pages 주소가 Actions 배포 결과에 표시됩니다.
+
+### 기존 정산표에서 확정한 배분
+
+`data/allocations.json`에는 기존 수팰리스 월별 납부 현황의 호수·입금일과 정확히 일치한 301호·402호 입금, 그리고 기존 정산서에서 연납으로 명시한 201호 입금의 배분이 기록되어 있습니다. TXT/CSV를 다시 가져올 때도 이 배분을 적용합니다. 같은 날짜에 여러 호수의 입금이 겹치거나 대상 월을 기존 페이지에서도 확정하지 않은 거래는 확인 필요로 유지합니다.
